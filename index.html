@@ -547,6 +547,7 @@ const GPU_TEST_IN = [1, 2, 3, 4];
 const GPU_TEST_OUT = '3,5,7,9';
 const SLUG_RE = /\s*\(([a-z0-9]+[_-][a-z0-9_-]+|difu|qwen|aicalc)\)$/;
 // Real screenshots of every app live in shots/<name>.webp (800x500); the name is derived from the app URL.
+const SHOTS_V = '20261215';   // bump after retaking screenshots: the CDN caches them for hours
 const shotName = url => url.replace(/^https?:\/\//, '').replace(/\/$/, '').toLowerCase().replace(/[^a-z0-9_]+/g, '-').replace(/^-|-$/g, '');
 
 // ─── Derived data ───
@@ -596,7 +597,7 @@ function cardHtml(a, o = {}) {
   const chips = chipsHtml(a, o.opt);
   return '<a class="card" data-app data-kind="' + a.kind + '" href="' + esc(a.url) + '" target="_blank" rel="noopener">'
     + '<div class="card-head"><span class="tile-h"><span class="badge ' + a.part.tone + '">' + ic(a.icon) + '</span><h3>' + esc(a.title) + '</h3></span>' + ic('arrow-up-right') + '</div>'
-    + (o.img ? '<img class="app-img" src="shots/' + a.shot + '.webp" width="800" height="500" loading="lazy" alt="Zrzut ekranu aplikacji ' + esc(a.title) + '">' : '')
+    + (o.img ? '<img class="app-img" src="shots/' + a.shot + '.webp?v=' + SHOTS_V + '" width="800" height="500" loading="lazy" alt="Zrzut ekranu aplikacji ' + esc(a.title) + '">' : '')
     + '<div class="card-body">' + (o.part ? '<span class="app-p">' + esc(a.part.title) + '</span>' : '') + (o.topic ? '<span class="app-p">' + esc(a.topic) + '</span>' : '') + '<p>' + esc(a.note) + '</p></div>'
     + (chips ? '<div class="card-foot">' + chips + '</div>' : '') + '</a>';
 }
