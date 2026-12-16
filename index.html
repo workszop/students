@@ -134,7 +134,7 @@
   /* ---- Radii (friendly, generous) ---- */
   /* Page gutter (user decision 2026-11-07): content ~70% of the viewport on wide screens
      (15% margin each side from ~1280px), never squeezed below 900px, 16-72px on phones/tablets.
-     Every full-width band, header row, page head and footer pads its content with it. */
+     Every full-width band, header row, and page head pads its content with it. */
   --gutter: max(clamp(16px, 4vw, 72px), min(15vw, calc((100vw - 900px) / 2)));
   --r-xs: 6px; --r-sm: 10px; --r-md: 14px; --r-lg: 20px; --r-xl: 28px; --r-pill: 999px;
 
@@ -358,9 +358,6 @@ a.card:hover .card-head > .ic { color: var(--ink); }
 .cards.small .card-foot { padding: 8px 14px; }
 .empty { padding: 28px 0 60px; margin: 0; color: var(--ink-3); }
 
-footer { border-top: 1px solid var(--line); }
-footer .wrap { padding-top: 24px; padding-bottom: 40px; font-family: var(--font-sans); font-size: var(--body-sm); color: var(--ink-3); }
-
 @media (max-width: 768px) {
   .edu-header-inner { padding: 6px var(--gutter); }
   .page-head { padding: 18px var(--gutter) 28px; }
@@ -402,7 +399,6 @@ footer .wrap { padding-top: 24px; padding-bottom: 40px; font-family: var(--font-
 <nav class="strip" aria-label="Części warsztatu"><div class="wrap"><div class="pills" id="pills"></div></div></nav>
 
 <main id="view"></main>
-<footer><div class="wrap">Aplikacje edulab. Stan na 9 listopada 2026. Oznaczenie EN: aplikacja tylko po angielsku.</div></footer>
 
 <script src="https://cdn.jsdelivr.net/npm/lucide@1.57.0/dist/umd/lucide.min.js"
   integrity="sha384-Qp5jsYqEgOGiWD8YMQ6yXIycASOePxr9mmbt+Ua0Wu1IScYxo0Pxf7o3Kx6NWJID"
