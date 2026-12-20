@@ -92,6 +92,11 @@
   --grape-soft: #7A5AC2;  /* white text 5.2:1 */
   --grape-ink:  #FFFFFF;
 
+  /* Berry - 6th category tone, from the play palette */
+  --berry:      #C6478B;
+  --berry-soft: #B23A79;  /* white text 5.5:1 */
+  --berry-ink:  #FFFFFF;
+
   /* Legacy role aliases - older edulab apps use these names */
   --marigold: var(--yellow); --marigold-600: var(--yellow-600); --marigold-soft: var(--yellow-soft); --marigold-ink: var(--yellow-ink);
   --teal:     var(--blue);   --teal-600:     var(--blue-600);   --teal-soft:     var(--blue-soft);   --teal-ink:     var(--blue-ink);
@@ -278,6 +283,7 @@ body { margin: 0; padding: 0; background: var(--paper); }
 .tone-yellow { background: var(--yellow-soft); color: var(--yellow-ink); }
 .tone-green  { background: var(--green-soft);  color: var(--green-ink); }
 .tone-red    { background: var(--red-soft);    color: var(--red-ink); }
+.tone-berry  { background: var(--berry-soft);  color: var(--berry-ink); }
 .tone-ink    { background: var(--ink);         color: var(--paper); }
 .tone-stone  { background: var(--paper-3);     color: var(--ink); }
 .ic { width: 18px; height: 18px; flex: none; }
@@ -532,6 +538,15 @@ const PARTS = [
         ['core', 'Jedna firma, trzy odpowiedzi', 'https://data.warsztaty-ai.com/', 'Trzy systemy podają trzy różne liczby. Budujesz platformę danych, ontologię i API, a na koniec oglądasz całą architekturę. PL/EN.'],
         ['support', 'Dane warsztatowe', 'https://dane.warsztaty-ai.com/', 'Gotowe zbiory danych do ćwiczeń i testowania aplikacji.'],
         ['support', 'Edytor Markdown', 'https://edytor-markdown.warsztaty-ai.com/', 'Piszesz w Markdown, widzisz wynik i zapisujesz go jako PDF.'],
+      ]},
+    ],
+  },
+  {
+    id: 'vibe-coding', short: 'Vibe coding', title: 'Vibe coding', tone: 'tone-berry', icon: 'code-xml',
+    lead: 'Aplikacje napisane w rozmowie z AI. Opisujesz zwykłym językiem, co ma powstać, sprawdzasz wynik w przeglądarce i prosisz o poprawki. Kod pisze model.',
+    blocks: [
+      { title: 'Małe narzędzia', icon: 'hammer', items: [
+        ['support', 'Generator i czytnik kodów QR', 'https://qr.warsztaty-ai.com/', 'Wpisujesz adres albo tekst i pobierasz kod QR. Wgrywasz zdjęcie kodu i odczytujesz, co w nim zapisano (EN).'],
       ]},
     ],
   },
